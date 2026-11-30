@@ -136,7 +136,7 @@ def render(
     # -- constrain to a symmetric width around center_x sized by whichever
     # side is tighter (left margin vs. the logo), shrink the font if it's
     # still too wide, and finally wrap onto a 2nd line as a last resort.
-    title_text = f"Tamaño del {market_name}"
+    title_text = f"Informe del {market_name}"
     title_font = _font(font_bold, int(width * 0.026))
     title_pad = int(width * 0.015)
     max_title_w = 2 * min(center_x - margin, logo_left_x - title_pad - center_x)
