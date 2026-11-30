@@ -62,8 +62,8 @@ PRESET_SEGMENT_LABELS = [
 # below numbers them (-1 / -2) if both are selected together so neither
 # silently overwrites the other inside the archive.
 RESULT_SECTIONS = [
-    ("all_growth1_image", "📈 Market Growth — Style 1", "all_g1", lambda name: f"cuota-del-{name}"),
-    ("all_growth2_image", "📈 Market Growth — Style 2", "all_g2", lambda name: f"cuota-del-{name}"),
+    ("all_growth1_image", "📈 Market Growth — Style 1", "all_g1", lambda name: f"informe-del-{name}"),
+    ("all_growth2_image", "📈 Market Growth — Style 2", "all_g2", lambda name: f"informe-del-{name}"),
     ("all_regional_image", "🗺️ Regional Analysis", "all_reg", lambda name: f"{name}-region"),
     ("all_seg_image", "🍩 Segmentation", "all_seg", lambda name: f"{name}-segmento"),
 ]
